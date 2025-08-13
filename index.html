@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>APE TRAFF — Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script>
+      // Telegram Mini App bootstrap
+      window.addEventListener('DOMContentLoaded', () => {
+        if (window.Telegram && Telegram.WebApp) {
+          Telegram.WebApp.ready();
+          Telegram.WebApp.expand();
+          // Optional theme sync
+          document.documentElement.classList.toggle('dark', Telegram.WebApp.colorScheme === 'dark');
+        }
+      });
+    </script>
+  </head>
+  <body class="bg-[#0A0A0A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

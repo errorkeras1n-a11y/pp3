@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Benzin Bold font-face (drop your font file into public/fonts/benzin-bold.woff2) */
+@font-face {
+  font-family: "Benzin";
+  src: url("/fonts/benzin-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-benzin-bold { font-family: "Benzin", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; font-weight: 700; }
